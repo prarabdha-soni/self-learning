@@ -1,0 +1,88 @@
+[
+  {
+    "query": "What is RAG and how does it improve LLM accuracy?",
+    "steps": {
+      "ingestion": {
+        "status": "success",
+        "documents": 3
+      },
+      "embedding": {
+        "status": "success",
+        "chunks": 3
+      },
+      "memory": {
+        "status": "success",
+        "vector_items": 3,
+        "graph_entities": 6
+      },
+      "rag": {
+        "status": "success",
+        "results": 3
+      },
+      "reranking": {
+        "status": "success",
+        "results": 3
+      },
+      "tools": {
+        "status": "success",
+        "used": false
+      },
+      "generation": {
+        "status": "success",
+        "response_length": 247
+      },
+      "evaluation": {
+        "status": "success",
+        "quality": "needs_review",
+        "scores": {
+          "hallucination": 0.5
+        }
+      }
+    },
+    "status": "success",
+    "final_response": "RAG (Retrieval Augmented Generation) is a technique that enhances LLM accuracy by retrieving relevant documents from a knowledge base and augmenting the prompt with this context. This approach grounds the model in facts and reduces hallucinations."
+  },
+  {
+    "query": "Tell me about knowledge graphs and semantic reasoning",
+    "steps": {
+      "ingestion": {
+        "status": "success",
+        "documents": 3
+      },
+      "embedding": {
+        "status": "success",
+        "chunks": 3
+      },
+      "memory": {
+        "status": "success",
+        "vector_items": 3,
+        "graph_entities": 6
+      },
+      "rag": {
+        "status": "success",
+        "results": 6
+      },
+      "reranking": {
+        "status": "success",
+        "results": 3
+      },
+      "tools": {
+        "status": "success",
+        "used": false
+      },
+      "generation": {
+        "status": "success",
+        "response_length": 260
+      },
+      "evaluation": {
+        "status": "success",
+        "quality": "good",
+        "scores": {
+          "hallucination": 0.0
+        }
+      }
+    },
+    "status": "success",
+    "final_response": "Knowledge graphs represent entities and relationships in a structured format. They enable semantic reasoning by capturing domain-specific knowledge, allowing AI systems to understand connections between concepts and provide more accurate, contextual responses."
+  }
+]
